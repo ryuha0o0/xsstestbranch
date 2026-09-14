@@ -33,3 +33,10 @@ data/exports/*
 .omx/
 .gjc/
 tmp/
+
+# PE static analysis: never commit the instructor's real samples (some are
+# malicious) or the CSV generated from them to this public repository.
+pe_static_analysis/real_samples/*
+!pe_static_analysis/real_samples/.gitkeep
+pe_static_analysis/features.csv
+features.csv

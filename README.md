@@ -27,12 +27,17 @@ XSS와 SQL Injection 진단 결과를 수집하고, 규칙 기반 1차 판정과
 │   └── exports/           # 생성된 Excel 보고서 (Git 제외)
 ├── docs/                  # 아키텍처와 팀 문서
 ├── lab_app/               # 격리된 Flask 실습 웹앱
+├── pe_static_analysis/    # (별도 과제) PE 정적 특징 추출기 + AI 검증 보고서 템플릿
 ├── scanners/              # XSS·SQLi 스캐너와 공통 로직
 ├── tests/                 # 자동화 테스트
 ├── .env.example
 ├── main.py                # 로컬 통합 실행 진입점
 └── requirements.txt
 ```
+
+> `pe_static_analysis/`는 이 저장소의 XSS/SQLi 실습 파이프라인과는 별개로, "생성형AI를
+> 활용한 악성코드 분석 및 대응" 과제_1(PE 정적 특징 추출기 작성)을 위해 추가된 독립
+> 모듈입니다. 자세한 내용은 `pe_static_analysis/README.md`를 참고하세요.
 
 ## 시작하기
 
